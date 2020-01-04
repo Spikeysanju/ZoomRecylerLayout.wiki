@@ -1,4 +1,3 @@
-# Zoom Recycler Layout !
+# Android Dashboard UI Using GridLayout!
 
-This is an android recycler view zoom layout manager
-![center](https://pbs.twimg.com/media/EMClvTEUUAEfS8X.jpg)
+![center](https://cdn.dribbble.com/users/2352042/screenshots/9066838/media/4ac122939ed790f35ea05ec839fc923c.png)
